@@ -1,8 +1,8 @@
 # Skryvo piece for Activepieces
 
-An [Activepieces](https://www.activepieces.com) piece for [Skryvo](https://skryvo.ai): draft posts, emails and
-listings in a brand's voice, design a post's picture, plan and write articles, schedule approved posts, publish
-articles to a blog, and start flows when a post publishes or fails, an article is ready or a post's results come in.
+An [Activepieces](https://www.activepieces.com) piece for [Skryvo](https://skryvo.ai): write, design and
+schedule your social posts in your brand's voice, write fact-checked articles and publish them to your blog, and
+start flows when a post publishes or fails, an article is ready or a post's results come in.
 
 Skryvo is a hosted AI content platform, a paid service with a 7-day free trial on Hobby and Pro
 (https://skryvo.ai/pricing/). Docs: https://skryvo.ai/docs/
@@ -42,8 +42,6 @@ Write a Post never publishes. Schedule a Post publishes exactly the text it is g
 | Write an Article | Starts writing a plan (two generations); about four minutes |
 | Get an Article | Writing with its stage, done with its text and checked claims, or failed |
 | Publish an Article | Sends a finished article to a connected blog as a draft, or schedules it |
-| Write an Email | Subject lines, preheader, body and call to action; nothing is sent |
-| Write a Product Listing | Title, description and bullets for a marketplace |
 | Custom API Call | Any route of the agent API at `https://api.skryvo.ai/api/v1/agent` with the connection's key |
 | New Event (trigger) | Post published, post failed, article ready, article failed, results ready |
 

@@ -56,8 +56,6 @@ const INPUT = {
   write_article: { plan_id: 'pl_91ab3e', answers: [{ question: 'Q?', answer: 'A.' }] },
   get_article: { article_id: 'pl_91ab3e' },
   publish_article: { article_id: 'gen_a7c2f0', channel_id: 'conn_wp41' },
-  write_email: { about: 'Spring menu', email_type: 'promotional' },
-  write_listing: { product: 'Oak board', features: ['Solid oak'], marketplace: 'etsy' },
 };
 
 test('every action calls a route in the published spec and sends only its fields', async () => {

@@ -1,7 +1,7 @@
 {
   "name": "@skryvo/piece-skryvo",
-  "version": "0.1.1",
-  "description": "Skryvo for Activepieces: write, design and schedule posts and articles in a brand's voice, and start flows when posts publish.",
+  "version": "0.2.0",
+  "description": "Skryvo for Activepieces: write, design and schedule your social posts in your brand's voice, write fact-checked articles and publish them to your blog, and start flows when posts publish.",
   "main": "./dist/src/index.js",
   "directories": {
     "test": "test"

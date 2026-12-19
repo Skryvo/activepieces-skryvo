@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- Removed the email, product listing and ad copy actions: Skryvo no longer writes them.
+
 ## 0.1.1
 
 - Published from GitHub Actions through npm trusted publishing, with signed provenance; no npm token is stored.
