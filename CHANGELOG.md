@@ -3,6 +3,8 @@
 ## 0.2.0
 
 - Removed the email, product listing and ad copy actions: Skryvo no longer writes them.
+- New events to start from: a lead marked, a channel that needs reconnecting, an approval waiting, an inbox message
+  that needs a person, and a post taking off.
 
 ## 0.1.1
 

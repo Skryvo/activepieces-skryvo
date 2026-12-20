@@ -43,7 +43,7 @@ Write a Post never publishes. Schedule a Post publishes exactly the text it is g
 | Get an Article | Writing with its stage, done with its text and checked claims, or failed |
 | Publish an Article | Sends a finished article to a connected blog as a draft, or schedules it |
 | Custom API Call | Any route of the agent API at `https://api.skryvo.ai/api/v1/agent` with the connection's key |
-| New Event (trigger) | Post published, post failed, article ready, article failed, results ready |
+| New Event (trigger) | Post published, post failed, article ready, article failed, results ready, lead marked, channel needs reconnecting, approval waiting, inbox message needs a person, post taking off |
 
 New Event subscribes its own endpoint in Skryvo when the flow is enabled and removes it when disabled. Each
 delivery is checked against its `Skryvo-Signature` header with the endpoint's secret (an HMAC-SHA256 at most five
